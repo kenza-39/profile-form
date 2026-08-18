@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Personal Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Personal Profile</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <h1>ENJEI KENZA-KELLY NJANG</h1>
+
+    </head>
+    <button id="theme-toggle">Dark Mode</button>
+
+    <main>
+        <img src="IMG-20251212-WA0140.jpg" alt="My Photo" class="profile-image">width="200">
+        <h2>About Me</h2>
+        <button id="toggleBtn" onclick="showMore()">Show More</button>
+        <p id="moreInfo" style="display: none;">Hello! I am a software engineering student. I enjoy learning programming
+            and
+            building websites. I am
+            passionate about technology and improving my skills.</p>
+        <h2>My Interests</h2>
+        <ul>
+            <li>Web Development</li>
+            <li>Reading</li>
+            <li>learning new Technology</li>
+            <li>Listening to Music</li>
+        </ul>
+        <h2>My GitHub</h2>
+        <p>
+            <a href="https://github.com/kenza-39" target="_blank">
+                Visit my GitHub Profile
+                <section id="github" class="github-section">
+                    <h2>Latest GitHub Projects</h2>
+                    <p>Here are some of my latest projects from GitHub.</p>
+
+                    <div id="github-status">Loading repositories...</div>
+
+                    <div id="github-repos" class="repo-grid"></div>
+                </section>
+            </a>
+        </p>
+        <h2>My Skills</h2>
+
+        <section class="skills-grid">
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">Git & GitHub</div>
+            <div class="card">Responsive Design</div>
+            <div class="card">Problem Solving</div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+    <footer>
+        <p>&copy; 2023 ENJEI KENZA-KELLY NJANG. All rights reserved.</p>
+    </footer>
+</body>
